@@ -1,0 +1,55 @@
+{
+  "title": "Captain America The First Avenger",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Captain America The First Avenger.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 1277,
+      "default": true
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 1438,
+      "default": false
+    },
+    {
+      "id": "english_forced",
+      "lang": "en",
+      "label": "English (Forced)",
+      "file": "subs/english_forced.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 5,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt0458339",
+  "createdAt": "2026-12-20T09:52:35Z",
+  "imdbId": "tt0458339",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
